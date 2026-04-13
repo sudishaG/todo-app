@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo & Reminder Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Todo & Reminder Dashboard</h1>
+            <p>Stay organized with tasks and reminders</p>
+        </header>
+
+        <nav>
+            <button id="todosBtn" class="active">Todos</button>
+            <button id="remindersBtn">Reminders</button>
+            <button id="dashboardBtn">Dashboard</button>
+        </nav>
+
+        <main>
+            <section id="todosSection" class="section active">
+                <h2>Todos</h2>
+                <div class="input-group">
+                    <input type="text" id="todoInput" placeholder="Add a new todo...">
+                    <button id="addTodoBtn">Add</button>
+                </div>
+                <ul id="todoList"></ul>
+            </section>
+
+            <section id="remindersSection" class="section">
+                <h2>Reminders</h2>
+                <div class="input-group">
+                    <input type="text" id="reminderInput" placeholder="Reminder title...">
+                    <input type="datetime-local" id="reminderDateTime">
+                    <button id="addReminderBtn">Add Reminder</button>
+                </div>
+                <ul id="reminderList"></ul>
+            </section>
+
+            <section id="dashboardSection" class="section">
+                <h2>Dashboard</h2>
+                <div class="stats">
+                    <div class="stat-card">
+                        <h3>Pending Todos</h3>
+                        <p id="pendingTodosCount">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Completed Todos</h3>
+                        <p id="completedTodosCount">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Upcoming Reminders</h3>
+                        <p id="upcomingRemindersCount">0</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Overdue Reminders</h3>
+                        <p id="overdueRemindersCount">0</p>
+                    </div>
+                </div>
+
+                <h3>Recent Activity</h3>
+                <div id="activityLog"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
